@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Ethiopian Yirgacheffe",
+      "origin": "Gedeb, Ethiopia",
+      "roast": "Light",
+      "roastLabel": "Light Roast",
+      "process": "Washed",
+      "notes": "Bergamot, jasmine blossom, white peach",
+      "elevation": "2,100m",
+      "votes": 42,
+      "imageUrl": "/src/assets/images/coffee_ethiopian_pourover_1796794175856.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Colombian Huila Espresso",
+      "origin": "Pitalito, Colombia",
+      "roast": "Medium",
+      "roastLabel": "Medium Roast",
+      "process": "Honey Process",
+      "notes": "Dark cacao, burnt caramel, blood orange",
+      "elevation": "1,850m",
+      "votes": 38,
+      "imageUrl": "/src/assets/images/coffee_colombia_espresso_1796794176898.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Guatemala Antigua",
+      "origin": "Sacatepéquez, Guatemala",
+      "roast": "Medium",
+      "roastLabel": "Medium-Light",
+      "process": "Washed",
+      "notes": "Toasted hazelnut, milk chocolate, plum",
+      "elevation": "1,650m",
+      "votes": 34,
+      "imageUrl": "/src/assets/images/coffee_guatemala_flatwhite_1796794177062.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Kenya AA Nyeri",
+      "origin": "Nyeri, Kenya",
+      "roast": "Light",
+      "roastLabel": "Light-Medium",
+      "process": "Washed",
+      "notes": "Blackcurrant, ruby grapefruit, cane sugar",
+      "elevation": "1,950m",
+      "votes": 31,
+      "imageUrl": "/src/assets/images/coffee_kenya_coldbrew_1796794177589.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Sumatra Mandheling",
+      "origin": "Aceh, Indonesia",
+      "roast": "Dark",
+      "roastLabel": "Dark Roast",
+      "process": "Wet-Hulled",
+      "notes": "Warm cedar, bittersweet chocolate, clove",
+      "elevation": "1,500m",
+      "votes": 29,
+      "imageUrl": "/src/assets/images/coffee_sumatra_darkroast_1796794177311.jpg"
+    }
+  ],
+  "users": [],
+  "votes": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CremaRank",
+  "description": "Minimalist dark-mode coffee rating and voting application with persistent rankings, account authentication, and live analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
